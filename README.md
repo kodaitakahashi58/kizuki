@@ -254,7 +254,7 @@ MVPで作る機能は、「1. サービス概要」の「主な機能」のと�
 リンクを無効にする画面は、MVPに入れるか未定です（8章の懸念点⑤）。
 
 - 画面遷移図：[Figma](https://www.figma.com/design/rkDohgR4acIZXWTKSfyk4o/%E3%82%AD%E3%83%85%E3%82%AD%E3%80%80%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3?node-id=0-1)
-- ER図：（作成後にリンクを記入）
+- ER図：[Gyazo](https://gyazo.com/4380f3f759d789f9491c333d72211dd1)
 
 ### 本リリースで作る機能
 
