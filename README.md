@@ -420,3 +420,19 @@ MVPを使ってもらって、必要性が分かったものから選びます�
 3. 自分の体験か、ヒアリングの根拠があるか
 
 1つでも答えられなければ、「今は作らないもの」に置きます。
+
+
+## テストの実行方法
+
+次のコマンドで、テストを実行します。
+
+```bash
+docker compose run --rm web bundle exec rspec
+```
+
+測定結果（カバレッジ）は `coverage/index.html` に出力されます。
+次のコマンドで、ブラウザで開けます（macOSの場合）。
+
+```bash
+open coverage/index.html
+```
